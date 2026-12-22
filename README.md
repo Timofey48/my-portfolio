@@ -1,1 +1,5 @@
-# my-portfolio
+# Портфолио (my-portfolio)
+
+**Автор:** Шамрило Тимофей бСАУ-261 ВГТУ  
+**Описание:** Простой сайт-портфолио на HTML, CSS и JavaScript.  
+**Технологии:** HTML5, CSS3, JavaScript.
